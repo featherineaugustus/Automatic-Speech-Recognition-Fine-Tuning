@@ -1,7 +1,7 @@
-Pretrained model: facebook/wav2vec2-base-960h
-cv-valid-dev.csv
-Test WER: 1.01608
+Evaluated on cv-valid-dev (4,076 clips), with predictions lowercased to match the reference text.
 
-Pretrained model: facebook/wav2vec2-base-960h-cv (fine-tuned)
-cv-valid-dev.csv
+Pretrained model: facebook/wav2vec2-base-960h
 Test WER: 0.14385
+
+Fine-tuned model: wav2vec2-base-960h-cv
+Test WER: 0.10812

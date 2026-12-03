@@ -1,19 +1,25 @@
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and logs
 .env
 *.env
 *.log
-*.zip
+
+# Audio, archives and model weights
 *.mp3
 *.wav
+*.zip
 *.pt
 *.bin
 *.safetensors
+asr-train/wav2vec2-base-960h-cv/
+
+# Documents not meant for the repo
 *.docx
 *.doc
-# *.pdf
-
-# Ignore a specific PDF file
 HTX xData Technical Test Questions (DS).pdf

@@ -1,14 +1,12 @@
-# Exclude directory
-tests/
-common_voice/
-asr-train
-
-# Exclude all Markdown files
-*.md
-
-# Exclude all log files
-*.log
-*.mp3
-
-# Exclude the '.git' directory
+# Only requirements.txt and asr/ are needed in the image
 .git/
+common_voice/
+asr-train/
+hotword-detection/
+reports/
+**/__pycache__/
+**/*.mp3
+**/*.csv
+**/*.ipynb
+**/*.md
+**/*.log
