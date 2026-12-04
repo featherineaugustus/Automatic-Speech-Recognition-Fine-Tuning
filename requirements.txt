@@ -12,7 +12,7 @@ setuptools<75
 numpy<2
 soundfile
 librosa
-pandas
+pandas<3
 jiwer
 flask
 requests

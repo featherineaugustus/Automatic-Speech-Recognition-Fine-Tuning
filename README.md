@@ -52,6 +52,8 @@ Predictions are lowercased before scoring because the model outputs uppercase an
 
 ## Setup
 
+Use Python 3.9 (as in the Docker image) or 3.12. The upper bounds in `requirements.txt` are deliberate; for example, `pandas` 3 breaks the pinned `datasets` version.
+
 ```bash
 git clone https://github.com/featherineaugustus/Automatic-Speech-Recognition-Fine-Tuning.git
 cd Automatic-Speech-Recognition-Fine-Tuning
@@ -99,7 +101,7 @@ docker build -t asr-api .
 docker run -p 8001:8001 asr-api
 ```
 
-The model is downloaded when the container starts, so the first request has to wait for it. Uploads are not saved by the service.
+`main_build_docker.ipynb` has the same commands as notebook cells. The model is downloaded when the container starts, so the first request has to wait for it. Uploads are not saved by the service.
 
 ### Transcribe Common Voice
 
@@ -113,7 +115,7 @@ This transcribes `cv-valid-dev` and writes `asr/cv-valid-dev-saved.csv` with a `
 
 ## Fine-tuning
 
-`asr-train/cv-train-2a.ipynb` trains on the first 1,000 rows of `cv-valid-train` with a 70/30 train/validation split, then evaluates on `cv-valid-dev`. The model is saved to `asr-train/wav2vec2-base-960h-cv/`, which is not tracked by git. A CUDA GPU is needed (`fp16=True`).
+`asr-train/cv-train-2a.ipynb` trains on the first 1,000 rows of `cv-valid-train` with a 70/30 train/validation split, then evaluates on `cv-valid-dev`. The model and tokenizer are saved to `asr-train/wav2vec2-base-960h-cv/`, which is not tracked by git. A CUDA GPU is needed (`fp16=True`).
 
 ## Hotword detection
 
